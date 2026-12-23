@@ -1,0 +1,68 @@
+# Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Notebook/editor temporary files
+.ipynb_checkpoints/
+.~lock.*#
+*.swp
+*.tmp
+
+# Local secrets and environment configuration
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+
+# External research data is not redistributed from this repository.
+# Keep lightweight manifests and download instructions versionable.
+data/external/**
+!data/external/**/
+!data/external/**/README.md
+!data/external/**/manifest.csv
+!data/external/**/manifest.json
+!data/external/**/manifest_v3.json
+
+# Local tool settings
+.idea/
+.vscode/
+
+# Research datasets and raw recordings
+*.mat
+*.zip
+*.rar
+*.7z
+
+# Generated arrays, features and model binaries
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.joblib
+processed/
+models/
+
+# Downloaded external datasets
+data/external/
+
+# Generated experiment outputs (publish selected results in reports/)
+experiments_out/
+
+# Local agent/editor configuration
+.qwen/
+.codex/
+.agents/
+.ipynb_checkpoints/
+
+# Internal working notes
+PROJECT_MASTER_CONTEXT.md
+
+# Older report versions
+reports/final_research_report.pdf
+reports/final_research_report_v2.pdf
+reports/final_research_report_v3.pdf
+reports/final_research_report_v4.pdf
+reports/final_research_report_v5.pdf
